@@ -1,0 +1,249 @@
+/* ==========================================================
+   BrightPath Foundation – Stylesheet
+   Sections: Variables · Reset · Header · Hero · Content ·
+             Cards · Stats · Form · Footer · Responsive
+   ========================================================== */
+
+/* ---------- Variables ---------- */
+:root {
+  --green: #1f7a5a;
+  --dark: #12372a;
+  --accent: #f4a62a;
+  --bg: #f7faf8;
+  --text: #23302a;
+}
+
+/* ---------- Reset & Base ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ---------- Header & Navigation ---------- */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+  max-width: 1100px;
+  margin: auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--green);
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+nav ul {
+  display: flex;
+  gap: 22px;
+  list-style: none;
+}
+
+nav ul a {
+  font-weight: 600;
+}
+
+nav ul a:hover {
+  color: var(--green);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--accent);
+  color: #222;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  filter: brightness(0.95);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 110px 20px;
+  background: linear-gradient(135deg, var(--dark), var(--green));
+  color: #fff;
+  text-align: center;
+}
+
+.hero h1 {
+  max-width: 800px;
+  margin: 0 auto 16px;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  font-size: 1.15rem;
+  opacity: 0.92;
+}
+
+/* ---------- Generic Sections ---------- */
+section {
+  padding: 70px 20px;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 2rem;
+  color: var(--dark);
+}
+
+.sub {
+  margin-bottom: 40px;
+  text-align: center;
+  opacity: 0.8;
+}
+
+.alt {
+  background: #eaf3ee;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+/* ---------- About ---------- */
+.about {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.about h2 {
+  text-align: left;
+}
+
+.about .box {
+  padding: 40px;
+  border-radius: 16px;
+  background: var(--green);
+  color: #fff;
+  text-align: center;
+}
+
+.about .box h3 {
+  font-size: 1.6rem;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  padding: 28px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card .ico {
+  margin-bottom: 10px;
+  font-size: 2.2rem;
+}
+
+.card h3 {
+  margin-bottom: 6px;
+  color: var(--green);
+}
+
+/* ---------- Impact / Stats ---------- */
+.stats {
+  background: var(--dark);
+  color: #fff;
+}
+
+.stats h2 {
+  color: #fff;
+}
+
+.stats .grid {
+  text-align: center;
+}
+
+.stats b {
+  display: block;
+  font-size: 2.6rem;
+  color: var(--accent);
+}
+
+/* ---------- Contact Form ---------- */
+form {
+  display: grid;
+  gap: 14px;
+  max-width: 560px;
+  margin: auto;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #c5d3cb;
+  border-radius: 10px;
+  font: inherit;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 30px 20px;
+  background: var(--dark);
+  color: #cfe0d7;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 700px) {
+  nav ul {
+    display: none;
+  }
+}

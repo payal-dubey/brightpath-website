@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BrightPath Foundation – free education, digital skills and mentorship for every child.">
+  <title>BrightPath Foundation – Education for Every Child</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header>
+    <nav>
+      <a class="logo" href="#home">Bright<span>Path</span></a>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Programs</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HOME / HERO ========== -->
+    <section class="hero" id="home">
+      <h1>Every child deserves a bright path to learning</h1>
+      <p>
+        BrightPath Foundation brings free education, digital skills and
+        mentorship to underserved communities.
+      </p>
+      <a class="btn" href="#contact">Join as Volunteer</a>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about">
+      <div class="wrap about">
+        <div>
+          <h2>About Us</h2>
+          <p>
+            BrightPath Foundation is a (fictional) non-profit built for this
+            AI website-generation exercise. Our mission is to close the
+            education gap by combining volunteer teachers, low-cost technology
+            and community support.
+          </p>
+          <br>
+          <p>
+            <strong>Vision:</strong> A world where background never limits a child's potential.<br>
+            <strong>Mission:</strong> Provide quality learning access to 100,000 children by 2030.
+          </p>
+        </div>
+        <div class="box">
+          <h3>"Education is the one gift that multiplies when shared."</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROGRAMS / SERVICES ========== -->
+    <section class="alt" id="services">
+      <div class="wrap">
+        <h2>Our Programs</h2>
+        <p class="sub">What we do to create lasting change</p>
+
+        <div class="grid">
+          <article class="card">
+            <div class="ico">📚</div>
+            <h3>Free Classrooms</h3>
+            <p>After-school learning centres teaching core subjects to children aged 6–16.</p>
+          </article>
+
+          <article class="card">
+            <div class="ico">💻</div>
+            <h3>Digital Skills Lab</h3>
+            <p>Computer basics, coding and internet safety for students and young adults.</p>
+          </article>
+
+          <article class="card">
+            <div class="ico">🤝</div>
+            <h3>Mentorship</h3>
+            <p>One-on-one guidance from professionals on careers and higher education.</p>
+          </article>
+
+          <article class="card">
+            <div class="ico">🎓</div>
+            <h3>Scholarships</h3>
+            <p>Financial support so talented students can continue their studies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== IMPACT ========== -->
+    <section class="stats" id="impact">
+      <div class="wrap">
+        <h2>Our Impact</h2>
+        <p class="sub">Numbers that show what community can do</p>
+
+        <div class="grid">
+          <div><b>12,500+</b>Children taught</div>
+          <div><b>85</b>Learning centres</div>
+          <div><b>1,200</b>Volunteers</div>
+          <div><b>320</b>Scholarships</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact">
+      <div class="wrap">
+        <h2>Get Involved</h2>
+        <p class="sub">Volunteer, donate or partner with us</p>
+
+        <form id="contact-form">
+          <input type="text" placeholder="Your name" required>
+          <input type="email" placeholder="Email address" required>
+          <textarea rows="4" placeholder="How would you like to help?"></textarea>
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    © 2026 BrightPath Foundation (demo site) · Built with AI for the InAmigos Foundation Task 3
+  </footer>
+
+  <!-- ========== SCRIPT ========== -->
+  <script>
+    // Demo form handler: shows a message and clears the form (no data is sent).
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      alert("Thanks! This is a demo form.");
+      this.reset();
+    });
+  </script>
+
+</body>
+
+</html>
